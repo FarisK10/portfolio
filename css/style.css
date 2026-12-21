@@ -1,0 +1,39 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Segoe UI", Arial, sans-serif; background: #f5f6fa; color: #222; line-height: 1.6; overflow-wrap: anywhere; }
+header { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; padding: 12px 24px; background: #14213d; color: #fff; }
+.logo { font-size: 1.3rem; font-weight: bold; color: #fca311; }
+nav ul { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
+nav a { display: block; padding: 4px 12px; color: #fff; text-decoration: none; border-radius: 4px; }
+nav a:hover, nav a[aria-current="page"] { background: #fca311; color: #14213d; }
+main { max-width: 1100px; margin: 0 auto; padding: 24px 16px; }
+section { margin-bottom: 24px; }
+h1, h2, h3 { color: #14213d; margin-bottom: 12px; }
+ol, ul { padding-left: 20px; }
+a { color: #1d4e89; }
+.hero { text-align: center; padding: 48px 16px; background: #fff; border-top: 5px solid #fca311; }
+.cards { display: flex; flex-wrap: wrap; gap: 16px; }
+.cards article { flex: 1 1 280px; min-width: 0; }
+article, form, figure { background: #fff; padding: 16px; border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 24px; background: #fff; }
+caption { font-weight: bold; padding: 8px; }
+th, td { border: 1px solid #14213d; padding: 8px; text-align: left; }
+th { background: #14213d; color: #fff; }
+tbody tr:nth-child(even) { background: #e9edf5; }
+tbody tr:hover { background: #fca311; }
+.media { display: grid; grid-template-columns: 1fr 2fr; gap: 24px; }
+.post, figure { margin-bottom: 16px; }
+img, iframe { display: block; max-width: 100%; }
+img { height: auto; }
+iframe { width: 100%; border: 0; aspect-ratio: 16 / 9; }
+.map { aspect-ratio: auto; height: 350px; }
+label { display: block; font-weight: bold; margin-bottom: 4px; }
+input, textarea { width: 100%; padding: 10px; margin-bottom: 12px; border: 1px solid #888; border-radius: 4px; font: inherit; }
+input:focus, textarea:focus { outline: 2px solid #fca311; }
+button { padding: 10px 24px; background: #14213d; color: #fff; border: 0; border-radius: 4px; cursor: pointer; }
+button:hover { background: #fca311; color: #14213d; }
+footer { text-align: center; padding: 16px; background: #14213d; color: #fff; }
+@media (max-width: 700px) {
+  .media { grid-template-columns: minmax(0, 1fr); }
+  header { justify-content: center; padding: 8px; }
+  th, td { padding: 4px; font-size: 0.9rem; }
+}
